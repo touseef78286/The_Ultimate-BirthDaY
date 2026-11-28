@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Logs & caches
+*.log
+.vite/
+
+# Environment variables
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
